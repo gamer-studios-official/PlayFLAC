@@ -6,3 +6,5 @@ dist/
 *.pfx
 *.cer
 playflac_state.json
+*.png
+*.ico
